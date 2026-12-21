@@ -4,4 +4,4 @@
 
 Three case studies and six interactive projects covering data engineering, machine learning, Vietnamese NLP, computer vision and experimentation.
 
-Open `index.html` locally or serve the repository root with `python -m http.server 8080`. The standalone page includes the fonts, portrait and both CVs. Keep the separate PDFs in sync for direct links.
+Run `python -m http.server 8080` from the repository root. Check [Vietnamese](http://localhost:8080/) and [English](http://localhost:8080/?lang=en). The page loads images from `assets/` and links directly to the two PDFs above. Replace each PDF once to update both the direct link and the download button.
